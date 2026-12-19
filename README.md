@@ -35,9 +35,9 @@ REST API powering the Apparel Group Audit Management System — audit creation a
 
 3. Create a `.env` file in the backend root:
 ```env
-   DB_HOST=localhost
-   DB_PORT=5432
-   DB_USER=postgres
+   DB_HOST=
+   DB_PORT=
+   DB_USER=
    DB_PASSWORD=your_password
    DB_NAME=audit_db
 
